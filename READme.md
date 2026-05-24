@@ -17,5 +17,13 @@ alu-regex-data-extraction/
 ├── output/
 │   └── sample-output.json    ← Auto-generated clean results
 └── README.md
-
+Data Type     Notes
+Emails       All valid emails + ALU sub-categories (official / alumni / SI)
+URLs         HTTP/HTTPS only — rejects javascript: scheme
+Phone numbers International formats (+250, +1, +230)
+Credit cards  Visa, Mastercard, Amex — validated with Luhn algorithm
+Times        12-hour (AM/PM) and 24-hour formats
+HTML tags    Opening, closing, and self-closing tags
+Hashtags     Standard #word format
+Currency     USD ($) and Rwandan Franc (RWF)
 
