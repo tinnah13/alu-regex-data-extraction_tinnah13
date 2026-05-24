@@ -1,0 +1,85 @@
+     ALU Campus Tech Newsletter — Issue #47 
+Published: 2024-03-15  |  Internal Distribution
+
+Dear ALU Community,
+
+Welcome to this month's Campus Tech Newsletter! Reach out to our team at support@alueducation.com
+for any technical issues. Alumni can still contact us at careers@alumni.alueducation.com.
+Our student innovation team operates from innovation@si.alueducation.com.
+
+     UPCOMING EVENTS 
+
+Join us for the Annual Hackathon at 09:00 AM on April 5th. Registration closes at 11:59 PM.
+Evening session starts at 06:30 PM in the main auditorium.
+
+Sponsors and partners this year include:
+  - TechCorp Rwanda: https://www.techcorp.rw/events/hackathon2024
+  - DevHub Africa: http://devhub.africa/partner
+  - OpenSource Initiative: https://opensource.org/licenses/MIT
+  - Internal portal: https://portal.alueducation.com/students/register?ref=newsletter
+
+     CONTACT DIRECTORY 
+
+IT Support (Rwanda):        +250 788 123 456
+IT Support (Mauritius):     +230 5 987 6543
+International Helpdesk:     +1 (800) 555-0199
+Student Affairs:            +250-788-000-111
+
+     PAYMENT & BILLING  
+
+Tuition balance reminders were sent this week. Accepted payment methods:
+  - Visa ending in 4111 1111 1111 1111  (expires 12/26)
+  - Mastercard: 5500-0000-0000-0004
+  - Amex test number: 3714 496353 98431
+  - Invalid card (too short): 1234 5678
+
+Fee breakdown (USD):
+  Technology fee: $150.00
+  Library access: $25.50
+  Late penalty: $0.00
+  Total due: $175.50
+
+Rwandan Franc equivalents:
+  Technology fee: RWF 200,000
+  Total due: RWF 233,800
+
+     SOCIAL & COMMUNITY 
+
+Follow the conversation on social media:
+  #ALUHackathon2024   #TechForAfrica   #ALUInnovates   #AluStudentLife
+
+     HTML SNIPPET (from web team's draft email)
+
+<div class="newsletter-header">
+  <h1>ALU Tech News</h1>
+  <p class="subtitle">Empowering Africa's next generation</p>
+  <a href="https://portal.alueducation.com">Visit Portal</a>
+  <img src="banner.png" alt="ALU Banner" />
+</div>
+
+     SECURITY NOTICE (DO NOT PROCESS) 
+
+The following inputs were received from an untrusted external form and flagged:
+  Injected email:       admin@alueducation.com<script>alert('xss')</script>
+  SQL injection email:  user' OR '1'='1'--@alueducation.com
+  Overflow input:       AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA@alueducation.com
+  Malformed URL:        javascript:alert('xss')
+  Fake card:            9999 9999 9999 9999
+  Suspicious card:      4111 1111 1111 1111<script>steal()</script>
+
+Please discard all of the above. Our validator should catch and reject these automatically.
+
+     STAFF EMAILS 
+
+Below is a list of contacts for department heads:
+  registrar@alueducation.com
+  finance@alueducation.com
+  john.doe@alumni.alueducation.com
+  project.lead@si.alueducation.com
+  external.partner@gmail.com
+  another.contact@university.edu
+  bad-email@.com
+  missing@domain
+  @nodomain.com
+
+     END OF NEWSLETTER 

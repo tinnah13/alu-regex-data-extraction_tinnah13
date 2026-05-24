@@ -1,0 +1,91 @@
+{
+  "emails": {
+    "all": [
+      "su*****@alueducation.com",
+      "ca*****@alumni.alueducation.com",
+      "in********@si.alueducation.com",
+      "ad***@alueducation.com",
+      "AA********************************************************************************@alueducation.com",
+      "re*******@alueducation.com",
+      "fi*****@alueducation.com",
+      "jo******@alumni.alueducation.com",
+      "pr**********@si.alueducation.com",
+      "ex**************@gmail.com",
+      "an*************@university.edu"
+    ],
+    "alu_official": [
+      "su*****@alueducation.com",
+      "ad***@alueducation.com",
+      "AA********************************************************************************@alueducation.com",
+      "re*******@alueducation.com",
+      "fi*****@alueducation.com"
+    ],
+    "alu_alumni": [
+      "ca*****@alumni.alueducation.com",
+      "jo******@alumni.alueducation.com"
+    ],
+    "alu_si": [
+      "in********@si.alueducation.com",
+      "pr**********@si.alueducation.com"
+    ]
+  },
+  "urls": [
+    "https://www.techcorp.rw/events/hackathon2024",
+    "http://devhub.africa/partner",
+    "https://opensource.org/licenses/MIT",
+    "https://portal.alueducation.com/students/register?ref=newsletter",
+    "https://portal.alueducation.com"
+  ],
+  "phone_numbers": [
+    "+250 788 123 456",
+    "+230 5 987 6543",
+    "+1 (800) 555-0199",
+    "+250-788-000-111",
+    "4111 1111 1111",
+    "5500-0000-0000",
+    "3714 496353",
+    "9999 9999 9999",
+    "4111 1111 1111"
+  ],
+  "credit_cards": [
+    "**** **** **** 1111",
+    "**** **** **** 0004",
+    "**** **** ***8 431",
+    "**** **** **** 1111"
+  ],
+  "times": [
+    "09:00 AM",
+    "11:59 PM",
+    "06:30 PM"
+  ],
+  "html_tags": [
+    "<div class=\"newsletter-header\">",
+    "<h1>",
+    "</h1>",
+    "<p class=\"subtitle\">",
+    "</p>",
+    "<a href=\"https://portal.alueducation.com\">",
+    "</a>",
+    "<img src=\"banner.png\" alt=\"ALU Banner\" />",
+    "</div>",
+    "<script>",
+    "</script>",
+    "<script>",
+    "</script>"
+  ],
+  "hashtags": [
+    "#47",
+    "#ALUHackathon2024",
+    "#TechForAfrica",
+    "#ALUInnovates",
+    "#AluStudentLife"
+  ],
+  "currency": [
+    "$150.00",
+    "$25.50",
+    "$0.00",
+    "$175.50",
+    "RWF 200,000",
+    "RWF 233,800"
+  ]
+}
